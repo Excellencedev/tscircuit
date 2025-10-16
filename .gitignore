@@ -100,11 +100,9 @@ web_modules/
 
 # dotenv environment variable files
 
-.env
 .env.development.local
 .env.test.local
 .env.production.local
-.env.local
 
 # parcel-bundler cache (https://parceljs.org/)
 
@@ -173,7 +171,6 @@ dist
 
 # Finder (MacOS) folder config
 .DS_Store
-.vscode
 
 test-project
 
@@ -181,3 +178,4 @@ yalc.*
 *.yalc
 
 package-libonly.json
+config.bat
